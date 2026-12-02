@@ -616,6 +616,22 @@
             "size": 59.04,
             "url": "https://github.com/celudaiii-tech/celudai-updates/releases/download/moviebox.v4.0.03.1029.03.premium-1-1796195710/moviebox.v4.0.03.1029.03.premium.apk",
             "added": "2026-12-02 04:16"
+        },
+        {
+            "name": "movies-nogms-tvbox",
+            "package": "movies-nogms-tvbox",
+            "version": 2,
+            "size": 38.5,
+            "url": "https://github.com/celudaiii-tech/celudai-updates/releases/download/movies-nogms-tvbox-2-1796195827/movies-nogms-tvbox.apk",
+            "added": "2026-12-02 04:17"
+        },
+        {
+            "name": "mxltv-box",
+            "package": "mxltv-box",
+            "version": 1,
+            "size": 35.63,
+            "url": "https://github.com/celudaiii-tech/celudai-updates/releases/download/mxltv-box-1-1796195975/mxltv-box.apk",
+            "added": "2026-12-02 04:20"
         }
     ]
 }
