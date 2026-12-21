@@ -672,6 +672,22 @@
             "size": 2.77,
             "url": "https://github.com/celudaiii-tech/celudai-updates/releases/download/netxxus.go-1-1797858485/netxxus.go.apk",
             "added": "2026-12-21 10:08"
+        },
+        {
+            "name": "nx-xuper-hydra-4.99.20-account-protected",
+            "package": "nx-xuper-hydra-4.99.20-account-protected",
+            "version": 1,
+            "size": 20.56,
+            "url": "https://github.com/celudaiii-tech/celudai-updates/releases/download/nx-xuper-hydra-4.99.20-account-protected-1-1797858571/nx-xuper-hydra-4.99.20-account-protected.apk",
+            "added": "2026-12-21 10:10"
+        },
+        {
+            "name": "youcine-by.netxxus",
+            "package": "youcine-by.netxxus",
+            "version": 1,
+            "size": 34.13,
+            "url": "https://github.com/celudaiii-tech/celudai-updates/releases/download/youcine-by.netxxus-1-1797858680/youcine-by.netxxus.apk",
+            "added": "2026-12-21 10:13"
         }
     ]
 }
