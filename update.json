@@ -760,6 +760,14 @@
             "size": 53.71,
             "url": "https://github.com/celudaiii-tech/celudai-updates/releases/download/prime-video-premium.launion.2-1-1798436600/prime-video-premium.launion.2.apk",
             "added": "2026-12-28 02:44"
+        },
+        {
+            "name": "retrojuegos.by.koba",
+            "package": "retrojuegos.by.koba",
+            "version": 1,
+            "size": 57.3,
+            "url": "https://github.com/celudaiii-tech/celudai-updates/releases/download/retrojuegos.by.koba-1-1798436745/retrojuegos.by.koba.apk",
+            "added": "2026-12-28 02:46"
         }
     ]
 }
