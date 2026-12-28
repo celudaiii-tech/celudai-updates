@@ -696,6 +696,14 @@
             "size": 13.6,
             "url": "https://github.com/celudaiii-tech/celudai-updates/releases/download/ak47_sports-1-1797858823/ak47_sports.apk",
             "added": "2026-12-21 10:14"
+        },
+        {
+            "name": "aegis-sports-v1.2.4",
+            "package": "aegis-sports-v1.2.4",
+            "version": 1,
+            "size": 59.19,
+            "url": "https://github.com/celudaiii-tech/celudai-updates/releases/download/aegis-sports-v1.2.4-1-1798435271/aegis-sports-v1.2.4.apk",
+            "added": "2026-12-28 02:23"
         }
     ]
 }
