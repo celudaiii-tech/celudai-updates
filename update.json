@@ -744,6 +744,14 @@
             "size": 135.09,
             "url": "https://github.com/celudaiii-tech/celudai-updates/releases/download/playpelis2_1.0.0_mod.1-1-1798435671/playpelis2_1.0.0_mod.1.apk",
             "added": "2026-12-28 02:32"
+        },
+        {
+            "name": "playtv_premium_v30.0",
+            "package": "playtv_premium_v30.0",
+            "version": 1,
+            "size": 10.05,
+            "url": "https://github.com/celudaiii-tech/celudai-updates/releases/download/playtv_premium_v30.0-1-1798436567/playtv_premium_v30.0.apk",
+            "added": "2026-12-28 02:43"
         }
     ]
 }
